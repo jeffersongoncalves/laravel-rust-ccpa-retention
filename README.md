@@ -2,6 +2,10 @@
 
 # Laravel Rust CCPA Retention
 
+[![Release](https://img.shields.io/github/v/release/jeffersongoncalves/laravel-rust-ccpa-retention?style=flat-square)](https://github.com/jeffersongoncalves/laravel-rust-ccpa-retention/releases)
+[![Tests](https://img.shields.io/github/actions/workflow/status/jeffersongoncalves/laravel-rust-ccpa-retention/tests.yml?branch=main&label=tests&style=flat-square)](https://github.com/jeffersongoncalves/laravel-rust-ccpa-retention/actions/workflows/tests.yml)
+[![License](https://img.shields.io/github/license/jeffersongoncalves/laravel-rust-ccpa-retention?style=flat-square)](LICENSE.md)
+
 CCPA retention (Cal. Civ. Code §1798.100(a)(3): no longer than reasonably necessary) for [Laravel for Rust](https://laravel.com/rust). Personal information may be kept no longer than reasonably necessary for the disclosed purpose: this crate reads the retention period declared on each [laravel-rust-ccpa](https://github.com/jeffersongoncalves/laravel-rust-ccpa) field and, once it ends, anonymizes that column with the column's own strategy.
 
 - **Per column:** `name` can expire after 1 year while `email` lasts 2.
