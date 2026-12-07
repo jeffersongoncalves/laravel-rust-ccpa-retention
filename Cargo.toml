@@ -1,0 +1,18 @@
+[package]
+name = "laravel-rust-ccpa-retention"
+version = "0.1.0"
+edition = "2024"
+rust-version = "1.99"
+description = "CCPA retention (Cal. Civ. Code §1798.100(a)(3): no longer than reasonably necessary) for Laravel for Rust: anonymize personal data when its retention period ends, daily, with tombstones and re-apply after a backup restore"
+license = "MIT"
+repository = "https://github.com/jeffersongoncalves/laravel-rust-ccpa-retention"
+keywords = ["laravel", "ccpa", "retention", "privacy", "anonymization"]
+
+[dependencies]
+laravel-rust = { version = "0.2.0", default-features = false, features = ["database"] }
+laravel-rust-privacy = { git = "https://github.com/jeffersongoncalves/laravel-rust-privacy" }
+
+[dev-dependencies]
+laravel-rust = { version = "0.2.0", default-features = false, features = ["database-sqlite"] }
+laravel-rust-ccpa = { git = "https://github.com/jeffersongoncalves/laravel-rust-ccpa" }
+tokio = { version = "1", features = ["macros", "rt-multi-thread"] }
