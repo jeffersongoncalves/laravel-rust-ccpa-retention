@@ -24,8 +24,8 @@ Rust port of [jeffersongoncalves/laravel-ccpa-retention](https://github.com/jeff
 
 ```toml
 [dependencies]
-laravel-rust-ccpa = "0.1"
-laravel-rust-ccpa-retention = "0.1"
+jeffersongoncalves-laravel-rust-ccpa = "0.1"
+jeffersongoncalves-laravel-rust-ccpa-retention = "0.1"
 ```
 
 ```rust
